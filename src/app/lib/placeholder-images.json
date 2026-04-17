@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "course-1",
+      "description": "Introduction to Computer Science",
+      "imageUrl": "https://picsum.photos/seed/cs101/600/400",
+      "imageHint": "coding computer"
+    },
+    {
+      "id": "course-2",
+      "description": "Advanced Mathematical Concepts",
+      "imageUrl": "https://picsum.photos/seed/math/600/400",
+      "imageHint": "mathematics geometry"
+    },
+    {
+      "id": "course-3",
+      "description": "Digital Marketing Essentials",
+      "imageUrl": "https://picsum.photos/seed/marketing/600/400",
+      "imageHint": "marketing business"
+    },
+    {
+      "id": "hero-landing",
+      "description": "Students studying together",
+      "imageUrl": "https://picsum.photos/seed/study/1200/800",
+      "imageHint": "students studying"
+    }
+  ]
+}
