@@ -27,6 +27,19 @@ Project ini terkoneksi dengan: `git@github.com:goedu-unpam/sample.git`
     npm run genkit:dev
     ```
 
+## Troubleshooting Git
+Jika Anda menemui error "divergent branches" saat melakukan `git pull`, jalankan perintah berikut:
+
+1. Tentukan strategi merge:
+   ```bash
+   git config pull.rebase false
+   ```
+
+2. Pull dengan mengizinkan riwayat yang berbeda:
+   ```bash
+   git pull origin main --allow-unrelated-histories
+   ```
+
 ## Features
 - AI Personalized Study Plans
 - Dynamic Resource Recommendations
